@@ -1,0 +1,31 @@
+aid: pnl-social
+name: PNL
+description: 'PNL is a company surfaced via the API Evangelist harvest backlog (source: new-submission)
+  and added to the network as a stub for full-pipeline profiling.'
+url: https://artifacts.apis.io/pnl-social/apis.yml
+x-type: company
+x-source: harvest:new-submission
+x-tier: stub
+x-tier-reason: harvest
+specificationVersion: '0.20'
+created: '2026-12-23'
+modified: '2026-12-23'
+tags:
+- Company
+apis: []
+maintainers:
+- FN: Kin Lane
+  email: kin@apievangelist.com
+- FN: APIs.json
+  email: info@apis.io
+common:
+- type: Website
+  url: https://pnl.social
+- type: Documentation
+  url: https://pnl.social/docs
+x-submission-notes: 'OWNER SUBMISSION. Crypto trader data: who is long or short a Hyperliquid market by
+  name, ranked traders on perps and Solana memecoins, their open positions and record. OpenAPI: https://pnl.social/openapi.json
+  llms.txt: https://pnl.social/llms.txt MCP server, no key for the reads: https://pnl.meme/v1/mcp (official
+  MCP'
+x-submission-probe: 2026-12-23 root 200 206064 0 -> pnl.social/; invented path 404; /openapi.json 200;
+  /llms.txt 200
